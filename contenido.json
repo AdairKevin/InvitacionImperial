@@ -75,6 +75,11 @@
     "cuenta": "Mercado Pago <br> 1234 - 5678 - 9012 - 3456",
     "separador": "assets/img/separador1.png"
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Tu lugar",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "frase": "Los mejores momentos, merecen ser compartidos",
     "agradecimiento": "!Gracias por acompañarnos en este día tan especial!",
